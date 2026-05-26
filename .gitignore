@@ -1,0 +1,22 @@
+# Dataset & processed data (too large for GitHub)
+data/raw/
+data/processed/
+
+# Trained model weights
+models/*.h5
+models/*.keras
+
+# Claude Code internal settings
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
